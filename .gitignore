@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python / macOS clutter
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
+
+# Old draft copies (file names end in spaces)
+agent.py\ 
+llm_explainer.py\ 
+rule_engine.py\ \ 
+requirements.txt\ \ 
